@@ -147,11 +147,9 @@ This project is licensed under the ISC License.
 
 ## 👨‍💻 Author
 
-**Sahil Rathore**
+**Pramod Meena**
 
-- 🔗 GitHub: https://github.com/SAHILRATHORE
-- 🔗 LinkedIn: https://www.linkedin.com/in/sahil-rathore-641119245/
-- 🔗 Instagram: https://www.instagram.com/saahhhhiiiiiiiillllllllll/
+- 🔗 GitHub: https://github.com/MR-PRAMODMEENA
 
 ## 🙌 Acknowledgements
 
